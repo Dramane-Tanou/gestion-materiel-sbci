@@ -1,4 +1,3 @@
-# Utiliser PHP avec FPM et Composer
 FROM php:8.2-cli
 
 # Installer extensions nécessaires
@@ -10,7 +9,6 @@ RUN apt-get update && apt-get install -y \
 # Installer Composer
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
-# Créer dossier app
 WORKDIR /app
 
 # Copier projet
@@ -25,8 +23,8 @@ RUN composer install --no-dev --optimize-autoloader \
 # Générer la clé si absente
 RUN php artisan key:generate --force || true
 
-# Exposer port Render
+# Exposer port
 EXPOSE 10000
 
-# Démarrer Laravel
+# Lancer Laravel
 CMD php artisan migrate --force && php artisan serve --host 0.0.0.0 --port 10000
