@@ -3,7 +3,6 @@ services:
     name: laravel-app
     env: docker
     plan: free
-    buildCommand: "" # géré dans le Dockerfile
     envVars:
       - key: APP_KEY
         generateValue: true
@@ -17,28 +16,21 @@ services:
         value: pgsql
       - key: DB_HOST
         fromDatabase:
-          name: laravel-db
+          name: dpg-d36jmu0dl3ps738dpds0-a
           property: host
       - key: DB_PORT
         fromDatabase:
-          name: laravel-db
+          name: 5432
           property: port
       - key: DB_DATABASE
         fromDatabase:
-          name: laravel-db
+          name: gestion_materiel_st4f
           property: database
       - key: DB_USERNAME
         fromDatabase:
-          name: laravel-db
+          name: X7am6ukVbwHIXm2I5N40StE5QNOi9LbM
           property: user
       - key: DB_PASSWORD
         fromDatabase:
-          name: laravel-db
+          name: X7am6ukVbwHIXm2I5N40StE5QNOi9LbM
           property: password
-
-databases:
-  - name: laravel-db
-    plan: free
-    databaseName: laravel
-    user: laravel
-    ipAllowList: [] # autoriser toutes les connexions internes
