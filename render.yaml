@@ -15,22 +15,12 @@ services:
       - key: DB_CONNECTION
         value: pgsql
       - key: DB_HOST
-        fromDatabase:
-          name: dpg-d36jmu0dl3ps738dpds0-a
-          property: host
+        value: dpg-d36jmu0dl3ps738dpds0-a   # Mets ici le host exact de ta DB
       - key: DB_PORT
-        fromDatabase:
-          name: 5432
-          property: port
+        value: 5432
       - key: DB_DATABASE
-        fromDatabase:
-          name: gestion_materiel_st4f
-          property: database
+        value: gestion_materiel_st4f        # Mets ici le nom exact de ta DB
       - key: DB_USERNAME
-        fromDatabase:
-          name: X7am6ukVbwHIXm2I5N40StE5QNOi9LbM
-          property: user
+        value: gestion_materiel_st4f_user   # Mets ici ton user
       - key: DB_PASSWORD
-        fromDatabase:
-          name: X7am6ukVbwHIXm2I5N40StE5QNOi9LbM
-          property: password
+        value: gestion_materiel_st4f_user               # Mets ici ton vrai mot de passe
