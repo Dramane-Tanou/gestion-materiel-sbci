@@ -14,7 +14,41 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="{{ asset('css/accueil.css') }}">
+   <style>
+    body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to bottom right, #f3f7fa, #ffffff);
+    color: #333;
+}
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #0d6efd !important;
+}
+.stat-card {
+    transition: transform 0.2s ease;
+    border: none;
+    background-color: #fff;
+}
+.stat-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.action-btn {
+    min-width: 200px;
+    font-weight: 500;
+}
+.footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 60px;
+}
+.emoji {
+    font-size: 2rem;
+}
+
+   </style>
 </head>
 <body>
 <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
