@@ -93,15 +93,6 @@ Le système permet à l’entreprise de suivre le cycle de vie complet d’un ma
 
 ## Déploiement et publication
 
-### Recommandation pour le portfolio
-
-Pour que le projet soit visible par les recruteurs, la meilleure configuration est :
-
-- backend Laravel : Railway ou Render ;
-- base de données : MySQL hébergée sur Railway / Render ;
-- front-end séparé : Vercel uniquement si vous avez un front dédié ;
-- pour ce projet, le backend Laravel est le point central et doit être publié sur un hébergeur PHP complet.
-
 ### Variables d’environnement de production
 
 ```env
