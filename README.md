@@ -1,64 +1,142 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+# Gestion de matériels – SBCI
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Application web de gestion de matériels développée dans le cadre d’un stage à la Société Burkinabè de Commerce et d’Industrie (SBCI) à Bobo-Dioulasso.
 
-## About Laravel
+## Contexte du projet
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+La gestion des matériels constitue un enjeu stratégique pour les entreprises, car elle garantit la disponibilité, la traçabilité et la bonne utilisation des ressources nécessaires aux activités quotidiennes. À la SBCI, cette gestion reposait essentiellement sur des méthodes manuelles, entraînant des pertes d’informations, des lenteurs administratives et une visibilité limitée sur le cycle de vie des équipements.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Pour répondre à ces difficultés, le projet propose la conception et le développement d’une application web de gestion de matériels. Elle permet de centraliser les données, de faciliter l’attribution des équipements aux employés ou unités, d’automatiser le suivi via des fiches et la génération de codes QR, ainsi que de consulter facilement l’historique et d’effectuer des impressions.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Objectifs
 
-## Learning Laravel
+- centraliser les matériels disponibles en stock ;
+- affecter les équipements aux employés ou aux unités ;
+- tracer les mouvements et l’historique des actions ;
+- générer des codes QR pour un suivi rapide ;
+- consigner les interventions via des fiches de suivi ;
+- faciliter l’impression et la consultation des informations ;
+- réduire les erreurs causées par la gestion manuelle.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Fonctionnalités principales
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- authentification sécurisée ;
+- gestion des employés ;
+- ajout et gestion du stock ;
+- attribution des matériels ;
+- historique détaillé des actions ;
+- génération de QR codes ;
+- fiches de suivi ;
+- impression de QR codes et rapports ;
+- interface ergonomique et responsive.
 
-## Laravel Sponsors
+## Stack technique
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+- Laravel 13
+- PHP 8.3
+- MySQL
+- Bootstrap
+- JavaScript
+- Simple QrCode
 
-### Premium Partners
+## Compte de démonstration
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+Pour permettre aux recruteurs et visiteurs de tester rapidement l’application, un compte de démonstration est préconfiguré :
 
-## Contributing
+- Email : sbcigestion@gmail.com
+- Mot de passe : SBCI2025!
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+> Ce compte est visible dans l’écran de connexion de l’application pour permettre un accès immédiat sans configuration supplémentaire.
 
-## Code of Conduct
+## Démarrage rapide
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Prérequis
 
-## Security Vulnerabilities
+- PHP 8.3+
+- Composer
+- MySQL
+- Node.js et npm
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Installation
 
-## License
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Accès
+
+Ouvrir l’URL locale et se connecter avec le compte de démonstration ci-dessus.
+
+## Structure du projet
+
+- `app/` : contrôleurs, modèles, logique métier ;
+- `database/` : migrations et seeders ;
+- `resources/views/` : vues de l’interface ;
+- `routes/` : routes du système ;
+- `public/` : actifs publics ;
+- `tests/` : tests fonctionnels.
+
+## Cas d’usage métier
+
+Le système permet à l’entreprise de suivre le cycle de vie complet d’un matériel :
+
+1. ajout au stock ;
+2. attribution à un employé ;
+3. suivi via QR code ;
+4. fiche de suivi lors d’une intervention ;
+5. historique complet des actions ;
+6. consultation rapide par l’administration.
+
+## Déploiement et publication
+
+### Recommandation pour le portfolio
+
+Pour que le projet soit visible par les recruteurs, la meilleure configuration est :
+
+- backend Laravel : Railway ou Render ;
+- base de données : MySQL hébergée sur Railway / Render ;
+- front-end séparé : Vercel uniquement si vous avez un front dédié ;
+- pour ce projet, le backend Laravel est le point central et doit être publié sur un hébergeur PHP complet.
+
+### Variables d’environnement de production
+
+```env
+APP_NAME="Gestion Matériel SBCI"
+APP_ENV=production
+APP_DEBUG=false
+APP_URL=https://votre-url
+DB_CONNECTION=mysql
+DB_HOST=...
+DB_PORT=3306
+DB_DATABASE=...
+DB_USERNAME=...
+DB_PASSWORD=...
+```
+
+Puis exécuter :
+
+```bash
+php artisan migrate --force
+php artisan db:seed
+```
+
+## Évolution envisagée
+
+- notifications automatiques ;
+- tableaux de bord et statistiques ;
+- export PDF et Excel ;
+- gestion multi-rôles ;
+- API de synchronisation ;
+- génération automatique de rapports.
+
+## Conclusion
+
+Ce projet illustre une vraie application de gestion interne d’entreprise, pensée pour répondre à un besoin concret de traçabilité et de gestion du matériel. Il démontre une capacité à analyser un besoin métier, concevoir une solution, développer avec Laravel et présenter un projet structuré, fonctionnel et documenté.
+
+---
+
+Projet réalisé dans le cadre du stage à la SBCI, à Bobo-Dioulasso.

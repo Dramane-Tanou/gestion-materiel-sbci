@@ -133,6 +133,31 @@
             color: #dc2626;
         }
 
+        .demo-box {
+            background: #fff7f7;
+            border: 1px solid #f4caca;
+            color: #6b1d1d;
+            border-radius: 14px;
+            padding: 0.9rem 1rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .demo-box strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: #b91c1c;
+        }
+
+        .demo-box code {
+            background: #fef2f2;
+            border-radius: 8px;
+            padding: 0.12rem 0.35rem;
+            font-size: 0.9em;
+            color: #7f1d1d;
+        }
+
         .back-button {
             display: block;
             margin-top: 1.2rem;
@@ -171,6 +196,12 @@
             </ul>
         </div>
     @endif
+
+    <div class="demo-box">
+        <strong>Compte de démonstration</strong>
+        Email : <code>sbcigestion@gmail.com</code><br>
+        Mot de passe : <code>SBCI2025!</code>
+    </div>
 
     <form method="POST" action="{{ route('login') }}" onsubmit="return addGmailSuffix()">
         @csrf
