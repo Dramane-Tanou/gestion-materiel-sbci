@@ -43,7 +43,7 @@ Pour répondre à ces difficultés, le projet propose la conception et le dével
 
 Pour permettre aux recruteurs et visiteurs de tester rapidement l’application, un compte de démonstration est préconfiguré :
 
-- Email : sbcigestion@gmail.com
+- Email : sbcigestion
 - Mot de passe : SBCI2025!
 
 > Ce compte est visible dans l’écran de connexion de l’application pour permettre un accès immédiat sans configuration supplémentaire.
